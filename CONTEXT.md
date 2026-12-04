@@ -3,41 +3,41 @@
 このファイルは `make_context.py` が自動生成します。手で編集しないでください。
 相談時はこれ一枚を渡し、必要なスクリプト本体は指名して別途渡します。
 
-- 生成: 2026-12-03 20:28 JST
-- コミット: `1ffd897` (main) / 2026-12-02 07:02
+- 生成: 2026-12-05 03:11 JST
+- コミット: `4570867` (main) / 2026-12-03 11:28
 
 ## いまの状態
 
 - 発行済株式数の充足: 3,849/3,853 (99.9%)
 - ネットネット候補（東証）: 179件
 - ネットネット候補（地方）: 5件
-- 名証: 掲載323件 / 期間内に約定94件 （相場日 2026-12-03 / 蓄積 20営業日）
+- 名証: 掲載323件 / 期間内に約定95件 （相場日 2026-12-04 / 蓄積 20営業日）
 - 東証重複の判別: run_screener_local.py 側で実施（結果は net_net_candidates_local.csv の is_local_only 列）
-- 名証の蓄積: 40営業日分 (2026-10-05 〜 2026-12-03)
+- 名証の蓄積: 40営業日分 (2026-10-06 〜 2026-12-04)
 
 ## スクリプト
 
 | ファイル | 行数 | sha1 | 更新 | 概要 |
 | --- | ---: | --- | --- | --- |
-| update_financials.py | 938 | `24191771` | 2026-12-03 20:04 |  |
-| financials.py | 155 | `7d573865` | 2026-12-03 20:04 | financial_cache.csv の読み込み・正規化・妥当性チェック。 |
-| run_screener.py | 492 | `1de82932` | 2026-12-03 20:04 |  |
-| run_screener_local.py | 300 | `424a664f` | 2026-12-03 20:04 | 地方単独上場（現状は名証）のネットネット候補を抽出し、 |
-| price_metrics.py | 246 | `8db84eec` | 2026-12-03 20:04 | ネットネットスクリーナー用の価格指標を計算して列として追加するモジュール。 |
-| save_history.py | 197 | `386a7ea7` | 2026-12-03 20:04 |  |
-| jpx_alerts.py | 138 | `c1e4138c` | 2026-12-03 20:04 | JPX が公開している監理・整理銘柄一覧を取得し、DataFrame で返す。 |
-| fetch_jpx_listed.py | 244 | `227df474` | 2026-12-03 20:04 | JPXが公開している「東証上場銘柄一覧」を取得し、証券コードの一覧を作る。 |
-| fetch_local_prices.py | 478 | `37172d10` | 2026-12-03 20:04 | 名証（名古屋証券取引所）の株式相場表PDFから株価・売買高を抽出する。 |
-| generate_html.py | 133 | `4b7dee36` | 2026-12-03 20:04 | 社名を取り出す。 |
-| generate_local_html.py | 249 | `61df2e74` | 2026-12-03 20:04 | 地方市場（名証）版ネットネット候補ページの生成。 |
-| generate_shortlist.py | 522 | `585b5419` | 2026-12-03 20:04 | net_net_candidates.csv（run_screener.py が出力、price_metrics.py で価格指標付与済み） |
-| make_context.py | 300 | `22a7bda8` | 2026-12-03 20:04 | リポジトリの現状を CONTEXT.md 一枚にまとめる。 |
+| update_financials.py | 938 | `24191771` | 2026-12-05 02:47 |  |
+| financials.py | 155 | `7d573865` | 2026-12-05 02:47 | financial_cache.csv の読み込み・正規化・妥当性チェック。 |
+| run_screener.py | 492 | `1de82932` | 2026-12-05 02:47 |  |
+| run_screener_local.py | 300 | `424a664f` | 2026-12-05 02:47 | 地方単独上場（現状は名証）のネットネット候補を抽出し、 |
+| price_metrics.py | 246 | `8db84eec` | 2026-12-05 02:47 | ネットネットスクリーナー用の価格指標を計算して列として追加するモジュール。 |
+| save_history.py | 197 | `386a7ea7` | 2026-12-05 02:47 |  |
+| jpx_alerts.py | 138 | `c1e4138c` | 2026-12-05 02:47 | JPX が公開している監理・整理銘柄一覧を取得し、DataFrame で返す。 |
+| fetch_jpx_listed.py | 244 | `227df474` | 2026-12-05 02:47 | JPXが公開している「東証上場銘柄一覧」を取得し、証券コードの一覧を作る。 |
+| fetch_local_prices.py | 478 | `37172d10` | 2026-12-05 02:47 | 名証（名古屋証券取引所）の株式相場表PDFから株価・売買高を抽出する。 |
+| generate_html.py | 133 | `4b7dee36` | 2026-12-05 02:47 | 社名を取り出す。 |
+| generate_local_html.py | 249 | `61df2e74` | 2026-12-05 02:47 | 地方市場（名証）版ネットネット候補ページの生成。 |
+| generate_shortlist.py | 522 | `585b5419` | 2026-12-05 02:47 | net_net_candidates.csv（run_screener.py が出力、price_metrics.py で価格指標付与済み） |
+| make_context.py | 300 | `22a7bda8` | 2026-12-05 02:47 | リポジトリの現状を CONTEXT.md 一枚にまとめる。 |
 
 ## データファイル
 
 ### financial_cache.csv
 
-- 行数: 3,853 / 列数: 29 / 更新: 2026-12-03 20:04
+- 行数: 3,853 / 列数: 29 / 更新: 2026-12-05 02:48
 - 列: `sec_code`, `filer_name`, `current_assets`, `total_liabilities`, `total_assets`, `equity_value`, `equity_type`, `equity_ratio`, `equity_basis`, `equity_total`, `equity_total_type`, `equity_ratio_total`, `equity_parent`, `equity_parent_type`, `equity_ratio_parent`, `cash_and_equivalents`, `cash_basis`, `cash_bs`, `cash_cf`, `shares_outstanding`, `shares_as_of`, `shares_source`, `doc_id`, `submit_date`, `doc_type`, `accounting_standard`, `consolidated`, `fiscal_period`, `bs_date`
 
 ```
@@ -48,18 +48,18 @@ sec_code  filer_name current_assets total_liabilities total_assets equity_value 
 
 ### stock_cache.csv
 
-- 行数: 3,066 / 列数: 8 / 更新: 2026-12-03 20:27
+- 行数: 3,066 / 列数: 8 / 更新: 2026-12-05 03:11
 - 列: `sec_code`, `ticker`, `price`, `shares`, `market_cap`, `status`, `updated_at`, `shares_updated_at`
 
 ```
 sec_code ticker  price    shares    market_cap  status updated_at shares_updated_at
-    6546 6546.T 1115.0 5285649.0  5893498635.0 SUCCESS 2026-12-03        2026-11-11
-    7115 7115.T 1173.0 9826788.0 11526822324.0 SUCCESS 2026-12-03        2026-11-11
+    6546 6546.T 1115.0 5285649.0  5893498635.0 SUCCESS 2026-12-04        2026-11-11
+    7115 7115.T 1173.0 9826788.0 11526822324.0 SUCCESS 2026-12-04        2026-11-11
 ```
 
 ### net_net_candidates.csv
 
-- 行数: 179 / 列数: 29 / 更新: 2026-12-03 20:27
+- 行数: 179 / 列数: 29 / 更新: 2026-12-05 03:11
 - 列: `sec_code`, `company_name`, `ticker`, `price`, `market_cap`, `ncav`, `nc_ratio`, `equity_ratio`, `cash_and_equivalents`, `net_cash`, `net_cash_ratio`, `current_assets`, `total_liabilities`, `total_assets`, `accounting_standard`, `consolidated`, `fiscal_period`, `bs_date`, `submit_date`, `調整後終値`, `前日比%`, `5日騰落%`, `20日騰落%`, `60日安値乖離%`, `120日安値乖離%`, `52週安値乖離%`, `52週高値乖離%`, `停滞日数`, `20日平均売買代金(百万円)`
 
 ```
@@ -70,19 +70,19 @@ sec_code    company_name ticker price   market_cap        ncav           nc_rati
 
 ### net_net_candidates_local.csv
 
-- 行数: 5 / 列数: 38 / 更新: 2026-12-03 20:28
+- 行数: 5 / 列数: 38 / 更新: 2026-12-05 03:11
 - 列: `sec_code`, `company_name`, `local_name`, `market`, `sector`, `price`, `price_date`, `days_since_trade`, `traded_days_20`, `avg_turnover_20`, `avg_turnover_20_m`, `window_days`, `as_of`, `shares`, `shares_as_of`, `shares_age_days`, `shares_stale`, `shares_source`, `market_cap`, `ncav`, `nc_ratio`, `equity_ratio`, `cash_and_equivalents`, `net_cash`, `net_cash_ratio`, `current_assets`, `total_liabilities`, `total_assets`, `accounting_standard`, `consolidated`, `fiscal_period`, `bs_date`, `submit_date`, `alert_section`, `is_supervised`, `is_tse_listed`, `is_local_only`, `tse_list_as_of`
 - ⚠ 全行が空の列: `alert_section`
 
 ```
 sec_code company_name local_name market sector  price price_date days_since_trade traded_days_20 avg_turnover_20 avg_turnover_20_m window_days      as_of    shares shares_as_of shares_age_days shares_stale                    shares_source   market_cap        ncav           nc_ratio equity_ratio cash_and_equivalents     net_cash     net_cash_ratio current_assets total_liabilities total_assets accounting_standard consolidated fiscal_period    bs_date submit_date alert_section is_supervised is_tse_listed is_local_only tse_list_as_of
-    6142     富士精工株式会社       富士精工  メイン市場    機 械 1892.0 2026-12-03              0.0             17         3588200               3.6          20 2026-12-03 3606778.0   2026-10-13              51        False NumberOfIssuedSharesAsOfFilingDa 6824023976.0 10425458000 1.5277581140784666        78.79         8507785000.0 2615847000.0 0.3833291045283397    16317396000        5891938000  27775311000              J-GAAP           連結    2027-02-28 2026-08-31  2026-10-13                       False         False          True       20261112
-    5979     カネソウ株式会社       カネソウ  メイン市場   金属製品 2490.0 2026-11-13             12.0              4          312250               0.3          20 2026-12-03 2880000.0   2026-11-13              20        False NumberOfIssuedSharesAsOfFilingDa 7171200000.0  9809115000 1.3678484772423025         88.3         9392985000.0 7324032000.0 1.0213119143239626    11878068000        2068953000  17678848000              J-GAAP           個別    2027-03-31 2026-09-30  2026-11-13                       False         False          True       20261112
+    6142     富士精工株式会社       富士精工  メイン市場    機 械 1848.0 2026-12-04              0.0             17         3643565               3.6          20 2026-12-04 3606778.0   2026-10-13              52        False NumberOfIssuedSharesAsOfFilingDa 6665325744.0 10425458000 1.5641333072708112        78.79         8507785000.0 2615847000.0 0.3924559879694906    16317396000        5891938000  27775311000              J-GAAP           連結    2027-02-28 2026-08-31  2026-10-13                       False         False          True       20261112
+    5979     カネソウ株式会社       カネソウ  メイン市場   金属製品 2490.0 2026-11-13             13.0              4          312250               0.3          20 2026-12-04 2880000.0   2026-11-13              21        False NumberOfIssuedSharesAsOfFilingDa 7171200000.0  9809115000 1.3678484772423025         88.3         9392985000.0 7324032000.0 1.0213119143239626    11878068000        2068953000  17678848000              J-GAAP           個別    2027-03-31 2026-09-30  2026-11-13                       False         False          True       20261112
 ```
 
 ### screening_history.csv
 
-- 行数: 12,875 / 列数: 14 / 更新: 2026-12-03 20:27
+- 行数: 13,054 / 列数: 14 / 更新: 2026-12-05 03:11
 - 列: `date`, `sec_code`, `company_name`, `price`, `market_cap`, `ncav`, `ncav_ratio`, `cash_and_equivalents`, `net_cash`, `net_cash_ratio`, `operating_income`, `operating_cf`, `equity_ratio`, `rank`
 - ⚠ 全行が空の列: `operating_income`, `operating_cf`
 
@@ -94,7 +94,7 @@ sec_code company_name local_name market sector  price price_date days_since_trad
 
 ### invalid_financials.csv
 
-- 行数: 2 / 列数: 12 / 更新: 2026-12-03 20:05
+- 行数: 2 / 列数: 12 / 更新: 2026-12-05 02:48
 - 列: `sec_code`, `filer_name`, `company_name`, `current_assets`, `total_liabilities`, `total_assets`, `equity_value`, `equity_ratio`, `doc_id`, `fiscal_period`, `bs_date`, `submit_date`
 
 ```
@@ -105,7 +105,7 @@ sec_code filer_name company_name current_assets total_liabilities total_assets e
 
 ### invalid_financials_local.csv
 
-- 行数: 2 / 列数: 12 / 更新: 2026-12-03 20:28
+- 行数: 2 / 列数: 12 / 更新: 2026-12-05 03:11
 - 列: `sec_code`, `filer_name`, `company_name`, `current_assets`, `total_liabilities`, `total_assets`, `equity_value`, `equity_ratio`, `doc_id`, `fiscal_period`, `bs_date`, `submit_date`
 
 ```
@@ -116,18 +116,18 @@ sec_code filer_name company_name current_assets total_liabilities total_assets e
 
 ### processed_docs.csv
 
-- 行数: 6,549 / 列数: 1 / 更新: 2026-12-03 20:04
+- 行数: 6,554 / 列数: 1 / 更新: 2026-12-05 02:48
 - 列: `doc_id`
 
 ```
   doc_id
-S100X3G8
-S100YEX8
+S100ZEO8
+S100ZK2S
 ```
 
 ### jpx_alerts_cache.csv
 
-- 行数: 148 / 列数: 4 / 更新: 2026-12-03 20:28
+- 行数: 148 / 列数: 4 / 更新: 2026-12-05 03:11
 - 列: `コード`, `銘柄名`, `指定年月日`, `区分`
 
 ```
@@ -138,7 +138,7 @@ S100YEX8
 
 ### tse_listed.csv
 
-- 行数: 4,437 / 列数: 4 / 更新: 2026-12-03 20:04
+- 行数: 4,437 / 列数: 4 / 更新: 2026-12-05 02:47
 - 列: `sec_code`, `company_name`, `market`, `as_of`
 
 ```
@@ -149,28 +149,28 @@ sec_code           company_name     market    as_of
 
 ### local_price_history.csv
 
-- 行数: 12,430 / 列数: 12 / 更新: 2026-12-03 20:28
+- 行数: 12,417 / 列数: 12 / 更新: 2026-12-05 03:11
 - 列: `date`, `sec_code`, `name`, `market`, `sector`, `alert_section`, `is_supervised`, `close`, `last_quote`, `volume_k`, `traded`, `turnover`
 
 ```
       date sec_code     name market sector alert_section is_supervised close last_quote volume_k traded turnover
-2026-10-05     138A 光フードサービス ネクスト市場    小売業                       False           3125.0      0.0  False      0.0
-2026-10-05     1438     岐阜造園  メイン市場    建設業                       False           2240.0      0.0  False      0.0
+2026-10-06     138A 光フードサービス ネクスト市場    小売業                       False           3130.0      0.0  False      0.0
+2026-10-06     1438     岐阜造園  メイン市場    建設業                       False           2240.0      0.0  False      0.0
 ```
 
 ### local_prices.csv
 
-- 行数: 323 / 列数: 15 / 更新: 2026-12-03 20:28
+- 行数: 323 / 列数: 15 / 更新: 2026-12-05 03:11
 - 列: `sec_code`, `name`, `market`, `sector`, `alert_section`, `is_supervised`, `price`, `price_date`, `last_quote`, `traded_days_20`, `avg_turnover_20`, `avg_turnover_20_m`, `days_since_trade`, `window_days`, `as_of`
 
 ```
 sec_code      name market sector alert_section is_supervised  price price_date last_quote traded_days_20 avg_turnover_20 avg_turnover_20_m days_since_trade window_days      as_of
-    2467 ＶＬＣセキュリティ ネクスト市場  サービス業                       False  222.0 2026-12-03                        20       208568385             208.6              0.0          20 2026-12-03
-    6623       愛知電 プレミア市場   電気機器                       False 7540.0 2026-12-03                        20       148937250             148.9              0.0          20 2026-12-03
+    2467 ＶＬＣセキュリティ ネクスト市場  サービス業                       False  225.0 2026-12-04                        20       202735080             202.7              0.0          20 2026-12-04
+    6623       愛知電 プレミア市場   電気機器                       False 7410.0 2026-12-04                        20       152674500             152.7              0.0          20 2026-12-04
 ```
 
 ## 出力ページ
 
-- index.html: 72 KB / 更新 2026-12-03 20:28
-- shortlist.html: 153 KB / 更新 2026-12-03 20:28
-- local.html: 8 KB / 更新 2026-12-03 20:28
+- index.html: 72 KB / 更新 2026-12-05 03:11
+- shortlist.html: 153 KB / 更新 2026-12-05 03:11
+- local.html: 8 KB / 更新 2026-12-05 03:11
